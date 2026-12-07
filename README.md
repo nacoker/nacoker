@@ -2,7 +2,7 @@
 
 # About Me
 
-⛳ Virtual Strength Coach and Research Team Member at P4S Golf
+🐻 Assistant Professor of Exercise Science at Mercer University
 
 🧠 PhD in Exercise Physiology from the University of Central Florida, MS and BS in Exercise Science from Georgia Southern University
 
@@ -18,6 +18,6 @@
 
 - Github: [@nacoker](https://www.github.com/nacoker)
 - Google Scholar: [Nicholas A. Coker](https://scholar.google.com/citations?user=F_wGc8wAAAAJ&hl=en&oi=ao)
-- Twitter: [@nickcokerphd](https://www.twitter.com/nickcokerphd)
+- Bluesky: [@nickcokerphd]((https://bsky.app/profile/nickcokerphd.bsky.social))
 - LinkedIn: [LinkedIn](https://www.linkedin.com/in/nick-coker-313274242/)
 - Email: [ncoker1400@gmail.com](ncoker1400@gmail.com)
